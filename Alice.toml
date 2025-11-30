@@ -1,0 +1,6 @@
+[package]
+name = "depend_on_climate"
+version = "0.1.0"
+
+[dependencies]
+climate = { path = "../climate" }
